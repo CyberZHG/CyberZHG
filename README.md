@@ -16,6 +16,7 @@
 | <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaPermanentDamageMod/refs/heads/main/PermanentDamage/icon.png" width="24"> | [Terraria - Permanent Damage](https://github.com/CyberZHG/TerrariaPermanentDamageMod) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846087836) | Deal permanent damage to enemies |
 | <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaStrawManMod/refs/heads/main/StrawMan/icon.png" width="24"> | [Terraria - Straw Man](https://github.com/CyberZHG/TerrariaStrawManMod) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846087836) | Straw man that draws aggro |
 | <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaMineBuddiesMod/refs/heads/main/MineBuddies/icon.png" width="24"> | [Terraria - Mine Buddies](https://github.com/CyberZHG/TerrariaMineBuddiesMod) | [Steam Workshop](steamcommunity.com/sharedfiles/filedetails/?id=3852224432) | Bots that play with the player |
+| <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaLifeCrystalChestMod/refs/heads/main/LifeCrystalChest/icon.png" width="24"> | [Terraria - Life Crystal Chest](https://github.com/CyberZHG/TerrariaLifeCrystalChestMod) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852277858) | A chest that slowly produces life crystals |
 
 ## Games
 
