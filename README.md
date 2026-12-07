@@ -6,7 +6,6 @@
 | <img src="https://raw.githubusercontent.com/CyberZHG/GraphLayout/refs/heads/main/docs/source/_static/favicon.svg" width="24"> | [Graph Layout](https://cyberzhg.github.io/GraphLayout/) | Directed graph layout and visualization tool |
 | <img src="https://raw.githubusercontent.com/CyberZHG/MIXAL/refs/heads/main/web/public/favicon.svg" width="24"> | [Online MIXAL Emualtor](https://cyberzhg.github.io/MIXAL/) | MIX assembly language emulator |
 | <img src="https://raw.githubusercontent.com/CyberZHG/parsing-toys/refs/heads/main/web/public/favicon.svg" width="24"> | [Parsing Toys](https://cyberzhg.github.io/parsing-toys/) | Collection of parsing methods and examples |
-| <img src="https://raw.githubusercontent.com/CyberZHG/fork-me-on-github-svg-ribbon/refs/heads/main/public/favicon.svg" width="24"> | [SVG Ribbon Generator](https://cyberzhg.github.io/fork-me-on-github-svg-ribbon/) | SVG ribbon for "Fork me on GitHub" banners |
 | <img src="https://raw.githubusercontent.com/CyberZHG/diff-viewer/refs/heads/main/web/public/favicon.svg" width="24"> | [Diff Viewer](https://cyberzhg.github.io/diff-viewer/) | Online text comparison tool |
 
 ## Mods
@@ -16,6 +15,7 @@
 | <img src="https://raw.githubusercontent.com/CyberZHG/AutoTerraMod/refs/heads/main/icon.png" width="24"> | [Terraria - Auto Factions](https://github.com/CyberZHG/AutoTerraMod/) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3826640205) | Bots that play terraria |
 | <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaPermanentDamageMod/refs/heads/main/PermanentDamage/icon.png" width="24"> | [Terraria - Permanent Damage](https://github.com/CyberZHG/TerrariaPermanentDamageMod) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846087836) | Deal permanent damage to enemies |
 | <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaStrawManMod/refs/heads/main/StrawMan/icon.png" width="24"> | [Terraria - Straw Man](https://github.com/CyberZHG/TerrariaStrawManMod) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846087836) | Straw man that draws aggro |
+| <img src="https://raw.githubusercontent.com/CyberZHG/TerrariaMineBuddiesMod/refs/heads/main/MineBuddies/icon.png" width="24"> | [Terraria - Mine Buddies](https://github.com/CyberZHG/TerrariaMineBuddiesMod) | [Steam Workshop](steamcommunity.com/sharedfiles/filedetails/?id=3852224432) | Bots that play with the player |
 
 ## Games
 
